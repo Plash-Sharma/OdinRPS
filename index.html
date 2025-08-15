@@ -3,11 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
     <title>OdinRPS</title>
     <script src="script.js"></script>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    
+    <div class="header">
+        <div class=heading>
+        <div class="heading1"> The Odin Project </div>
+        <div class="heading2"> Rock,Paper or Scissor Game</div>
+        </div>
+        <img src="./images/RPS.png" alt="RPS hand sign" class="logo">
+    </div>
+
+
+    <div class="container">
+        <div style="text-align:center; margin: 10px 0;">
+            <button class="start-button" style="font-family:Orbitron;">Start</button> 
+            
+        </div>
+
+        <div class="game">
+            <div class="Round"> Round : <span id="round-number">1</span></div>
+            <div class="options">
+                <button id="Rock" style="font-family:Orbitron;">Rock</button>
+                <button id="Paper" style="font-family:Orbitron;">Paper</button>
+                <button id="Scissor" style="font-family:Orbitron;">Scissor</button>
+            </div>
+            <div class="choices">
+            <div class="your-choice">
+                <p>Your choice: <span id="your-choice"></span></p>
+                <img id="your-choice-img" alt="Your choice image" width="64" height="64"> 
+            </div>
+            <div class="computer-choice">
+                <p>Computer chose: <span id="computer-choice"></span></p>
+                <img id="computer-choice-img" alt="Computer choice image" width="64" height="64"> 
+            </div>
+            </div>
+        </div>
+        <div class="score">
+            <div>Your score: <span id="your-score">0</span></div>
+            <div>Computer's score: <span id="computer-score">0</span></div>
+        </div>
+        <div class="result">
+            <p id="result-text"></p>
+        </div>
+    </div>
+    <div class="footer">
+        <p>Made with ❤️ by <a href="https://github.com/Plash-Sharma" target="_blank" rel="noopener noreferrer">Plash Sharma</a></p>
+    </div>
 </body>
 </html>
